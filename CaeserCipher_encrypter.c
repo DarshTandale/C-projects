@@ -2,7 +2,7 @@
 
 // Caesar cipher encrypter/decrypter.
 
-int main() {
+int main(void) {
     char word[100];
     int n;
     printf("Write a word to encrypt/decrypt: ");
