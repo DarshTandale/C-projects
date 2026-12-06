@@ -1,11 +1,11 @@
 #include <stdio.h>
 
-// Caesar cipher encrypter.
+// Caesar cipher encrypter/decrypter.
 
 int main() {
     char word[100];
     int n;
-    printf("Write a word to encrypt: ");
+    printf("Write a word to encrypt/decrypt: ");
     scanf("%99s", word);
     printf("How much should the digits be shifted by: ");
     scanf("%d", &n);
